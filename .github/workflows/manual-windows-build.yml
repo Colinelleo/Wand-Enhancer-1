@@ -11,6 +11,8 @@ jobs:
     runs-on: windows-latest
     steps:
       - uses: actions/checkout@v5
+        with:
+          ref: 2.2.1.0
 
       - uses: pnpm/action-setup@v5
         with:
