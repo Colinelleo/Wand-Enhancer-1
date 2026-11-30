@@ -12,8 +12,8 @@ jobs:
     steps:
       - uses: actions/checkout@v5
         with:
-          repository: k1tbyte/Wand-Enhancer
-          ref: master
+          repository: rs64/Wand-Enhancer
+          ref: 61e06a90ffd26cce3610b8774b4c7d28280eba55
 
       - uses: pnpm/action-setup@v5
         with:
